@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "강의명 CSV 저장",
+  "version": "1.0.0",
+  "description": "현재 탭의 수강 이력 표에서 강의명만 CSV로 저장합니다.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {"default_title": "강의명 CSV 저장", "default_popup": "popup.html"}
+}
